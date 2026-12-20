@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Политика конфиденциальности — Мои смены</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #10151c; --surface: #202a35; --text: #e5e9ef; --muted: #b7c0cc; --accent: #59e6ae; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { width: min(100% - 32px, 820px); margin: 0 auto; padding: 32px 0 64px; }
+    article { background: var(--surface); border-radius: 20px; padding: clamp(20px, 5vw, 48px); }
+    h1, h2 { line-height: 1.2; }
+    h1 { margin-top: 0; }
+    h2 { color: var(--accent); margin-top: 2em; }
+    li { margin: .45em 0; }
+    .notice { border-left: 4px solid var(--accent); padding: 12px 16px; background: rgba(89,230,174,.08); }
+    .placeholder { color: #ffd58a; }
+    a { color: var(--accent); }
+    footer { color: var(--muted); font-size: .9em; margin-top: 24px; }
+  </style>
+</head>
+<body>
+<main>
+<article>
+<h1>Политика конфиденциальности — «Мои смены»</h1>
+<p><strong>Дата вступления в силу:</strong> <span class="placeholder">[OWNER: заполнить дату]</span></p>
+<p><strong>Оператор:</strong> <span class="placeholder">[OWNER: заполнить имя или юридическое лицо]</span></p>
+<p><strong>Контакт:</strong> <span class="placeholder">[OWNER: заполнить support email]</span></p>
+
+<div class="notice"><strong>Черновик для owner review.</strong> Перед публикацией оператор должен заполнить placeholders, проверить актуальную production-сборку и утвердить текст политики.</div>
+
+<h2>1. Назначение приложения</h2>
+<p>«Мои смены» — офлайн-приложение для локального учёта рабочих смен, часов, километров, заработка, выплат, шаблонов, настроек и аудита изменений.</p>
+
+<h2>2. Какие данные обрабатываются</h2>
+<p>На устройстве пользователя приложение может хранить записи смен, финансовые entries, выплаты, allocations, corrections, opening balance, шаблоны, настройки и audit history. Эти записи используются для расчётов, журнала, календаря, статистики и отображения задолженности работодателя.</p>
+<p>В текущей реализации нет аккаунтов, рекламного профилирования, аналитики или сетевого API. В manifest отсутствует разрешение <code>INTERNET</code>. Разработчик не получает эти записи и не собирает их на сервере.</p>
+
+<h2>3. Локальная обработка и системные разрешения</h2>
+<ul>
+  <li><code>POST_NOTIFICATIONS</code> используется для локальных напоминаний после действия пользователя.</li>
+  <li><code>RECEIVE_BOOT_COMPLETED</code> используется для восстановления локального расписания reminders после системных событий.</li>
+  <li>Записи хранятся в локальной Room database приложения.</li>
+</ul>
+
+<h2>4. Резервные копии</h2>
+<p>Экспорт и импорт запускаются только пользователем через системный Android document picker. Пользователь выбирает destination или source файла и самостоятельно определяет, кому доступен экспортированный файл.</p>
+<p>Экспортируемый backup не отправляется оператору приложения. Формат текущего backup не является шифрованием: приложение не шифрует файл самостоятельно. Пользователь должен хранить файл в защищённом месте и учитывать, что выбранный storage provider или другое приложение с доступом к файлу может прочитать его содержимое.</p>
+<p>Перед reset и restore приложение создаёт проверяемый pre-operation backup согласно текущему flow. Restore заменяет локальные записи в транзакции после проверки формата.</p>
+
+<h2>5. Android automatic backup</h2>
+<p>Текущий manifest использует <code>android:allowBackup=&quot;false&quot;</code>. Rules для data extraction исключают file domain из cloud backup и device transfer. Это не является user-initiated export: переносить backup можно только вручную выбранным пользователем файлом.</p>
+
+<h2>6. Удаление</h2>
+<p>Пользователь может выполнить локальный reset после backup verification и точного подтверждения в приложении. Reset очищает локальные записи и возвращает стандартные настройки и шаблоны. Пользователь также контролирует удаление экспортированных файлов в выбранном storage.</p>
+<p>Серверной копии данных у приложения нет, поэтому не следует обещать удаление серверной копии. Удаление приложения и его локального хранилища регулируется Android и настройками устройства.</p>
+
+<h2>7. Ручная проверка GitHub Releases</h2>
+<p>В разделе «О приложении» пользователь может вручную запросить список последнего опубликованного релиза через HTTPS endpoint настроенного публичного GitHub repository. Запрос выполняется только по нажатию пользователя; фонового polling, аккаунтов, рекламы и telemetry нет.</p>
+<p>Приложение получает только release metadata и APK, если пользователь сам запускает проверку и загрузку. Перед открытием системного установщика проверяются package, versionCode/versionName, размер, SHA256 и certificate continuity относительно установленного приложения. Данные смен, выплаты, настройки и резервные копии в GitHub не отправляются.</p>
+
+<h2>8. Изменения политики и контакт</h2>
+<p>Оператор может обновлять эту политику при изменении реализации или требований к распространению. Актуальная опубликованная версия должна быть доступна по адресу:</p>
+<p class="placeholder">[OWNER: вставить approved HTTPS privacy-policy URL]</p>
+
+<footer>Эта HTML-страница не содержит analytics, cookies, external scripts или tracking.</footer>
+</article>
+</main>
+</body>
+</html>
