@@ -27,7 +27,7 @@
 
 ## Privacy
 
-Политика конфиденциальности: [privacy-policy/index.html](privacy-policy/index.html). Перед публичным использованием владелец должен заполнить контактные placeholders и опубликовать утверждённую политику по HTTPS.
+Политика конфиденциальности: [privacy-policy](https://metanikajkj-netizen.github.io/Moi-Smeny/privacy-policy/).
 
 ## Статус repository
 
