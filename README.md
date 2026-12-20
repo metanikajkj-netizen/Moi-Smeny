@@ -17,7 +17,11 @@
 
 ## Установка
 
+Последний release: [Мои смены 1.0.1](https://github.com/metanikajkj-netizen/Moi-Smeny/releases/latest).
+
 Скачайте APK из approved GitHub Release, проверьте `SHA256SUMS`, затем установите APK через Android system installer. Перед обновлением создайте и проверьте резервную копию в приложении.
+
+Для обновления с 1.0.0 требуется **ручная установка v1.0.1**: OTA-проверка в версии 1.0.0 может отклонять корректный GitHub redirect на `release-assets.githubusercontent.com`. После ручного обновления последующие проверки используют исправленный redirect allowlist.
 
 Инструкция: [INSTALL_RU.md](INSTALL_RU.md).
 

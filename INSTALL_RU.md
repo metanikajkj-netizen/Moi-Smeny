@@ -18,6 +18,8 @@
 
 В разделе «Настройки → О приложении» нажмите «Проверить обновление». Приложение выполняет один публичный HTTPS-запрос к GitHub Releases. Если релиз отсутствует, отображается «Опубликованных обновлений пока нет».
 
+**Переход с версии 1.0.0:** OTA-проверка 1.0.0 имеет известный redirect defect для корректного GitHub host `release-assets.githubusercontent.com`. Установите v1.0.1 вручную из [GitHub Release](https://github.com/metanikajkj-netizen/Moi-Smeny/releases/tag/v1.0.1), после чего OTA-проверки работают с исправленным allowlist. Не удаляйте текущую установку без fresh backup и isolated restore rehearsal.
+
 При наличии более нового release приложение показывает versionName, versionCode, release notes и размер. После загрузки проверяются:
 
 - package name;

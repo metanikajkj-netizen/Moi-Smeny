@@ -19,3 +19,9 @@
 ## Release manifest
 
 `shiftpay-release.json` содержит numeric versionCode/versionName, package, APK asset, SHA256, size и release notes. Приложение принимает только более новый versionCode и проверяет package, version, SHA256 и signing certificate continuity.
+
+## Hotfix 1.0.1
+
+Version `1.0.1`, versionCode `34`, исправляет GitHub OTA redirect allowlist: GitHub release downloads переходят с `github.com` на `release-assets.githubusercontent.com`. В версии 1.0.0 этот корректный host отклонялся. Переход с 1.0.0 требует ручной установки v1.0.1 с fresh backup и без удаления текущего приложения.
+
+Android runtime installation, isolated restore rehearsal and actual OTA download/install E2E remain unverified. Этот release не объявляется GOLD/STABLE или fully runtime-tested.
