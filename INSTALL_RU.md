@@ -11,7 +11,8 @@
    ```
 
 4. Проверьте package `com.shiftpay.app`, versionCode/versionName и certificate fingerprint в release notes.
-5. Установите APK через Android system installer.
+5. При первом ручном APK install Android может открыть системное разрешение «Установка неизвестных приложений» для выбранного browser/file manager. Разрешайте его только для доверенного источника, затем вернитесь к system installer.
+6. Установите APK через Android system installer и подтвердите установку явно.
 
 ## Обновление из приложения
 
