@@ -32,3 +32,25 @@
 ## Статус repository
 
 Публикация этого repository не означает готовность конкретного APK к production. Каждый Release должен пройти signing, SHA256, package/version, certificate continuity, clean-install/update и owner acceptance checks. Не публикуйте debug APK как production release.
+
+## ❤️ Поддержать разработчика
+
+Приложение полностью бесплатное: без рекламы, подписок и платных функций. Любая поддержка добровольна и не влияет на доступность возможностей приложения.
+
+[❤️ Поддержать через CloudTips — СБП и банковские карты](https://pay.cloudtips.ru/p/2c76c4ee)
+
+Криптовалютная поддержка:
+
+**Solana network**
+
+```text
+6yxtRPLkbkHm7b9VhvKuYj98idaCzArJiEqiicus8Ksg
+```
+
+**Ethereum network**
+
+```text
+0x280bc622ec4709602f4ee266cb89f58f6480562a
+```
+
+Перед отправкой обязательно проверьте сеть, валюту и адрес в кошельке. Не отправляйте активы через другую сеть и не полагайтесь на автоматически подставленный адрес без самостоятельной проверки.
