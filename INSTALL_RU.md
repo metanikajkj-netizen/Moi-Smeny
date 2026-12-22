@@ -16,6 +16,8 @@
 
 ## Обновление из приложения
 
+Текущий публичный release: [Мои смены 1.0.5](https://github.com/metanikajkj-netizen/Moi-Smeny/releases/tag/v1.0.5).
+
 В разделе «Настройки → О приложении» нажмите «Проверить обновление». Приложение выполняет один публичный HTTPS-запрос к GitHub Releases. Если релиз отсутствует, отображается «Опубликованных обновлений пока нет».
 
 **Переход с версии 1.0.0:** OTA-проверка 1.0.0 имеет известный redirect defect для корректного GitHub host `release-assets.githubusercontent.com`. Установите v1.0.1 вручную из [GitHub Release](https://github.com/metanikajkj-netizen/Moi-Smeny/releases/tag/v1.0.1), после чего OTA-проверки работают с исправленным allowlist. Не удаляйте текущую установку без fresh backup и isolated restore rehearsal.
@@ -40,10 +42,10 @@ Debug и production APK могут иметь разные подписи. Andro
 
 ```json
 {
-  "versionCode": 30,
-  "versionName": "1.0.0",
+  "versionCode": 38,
+  "versionName": "1.0.5",
   "package": "com.shiftpay.app",
-  "apkAsset": "ShiftPay-1.0.0.apk",
+  "apkAsset": "ShiftPay-1.0.5.apk",
   "sha256": "<64 lowercase hex characters>",
   "size": 12345678,
   "releaseNotes": "..."

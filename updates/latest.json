@@ -1,11 +1,11 @@
 {
-  "versionCode": 35,
-  "versionName": "1.0.2",
+  "versionCode": 38,
+  "versionName": "1.0.5",
   "package": "com.shiftpay.app",
-  "releaseTag": "v1.0.2",
-  "apkAsset": "ShiftPay-1.0.2.apk",
-  "assetUrl": "https://github.com/metanikajkj-netizen/Moi-Smeny/releases/download/v1.0.2/ShiftPay-1.0.2.apk",
-  "sha256": "ee76ba16d428cd1aa0c5d19e7db5a485480a28fe544b541969541e5bc640c491",
-  "size": 8190789,
-  "releaseNotes": "Техническое обновление для проверки встроенного механизма обновлений. Функциональных изменений нет."
+  "releaseTag": "v1.0.5",
+  "apkAsset": "ShiftPay-1.0.5.apk",
+  "assetUrl": "https://github.com/metanikajkj-netizen/Moi-Smeny/releases/download/v1.0.5/ShiftPay-1.0.5.apk",
+  "sha256": "fbba2688b86bd68e6cf16199a6057852ddbb250d22dc1d2a75f5974ceef5b93e",
+  "size": 8239941,
+  "releaseNotes": "Исправлен доступ к действиям точек сверки и восстановлено прямое открытие формы выплаты с главного экрана. Добавлены расчёты по диапазону дат и отчёты сверки. История выплат и распределение сохранены."
 }

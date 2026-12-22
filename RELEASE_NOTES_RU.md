@@ -1,27 +1,26 @@
-# Release notes — «Мои смены» 1.0.0
+# Release notes — «Мои смены» 1.0.5
 
-- package: `com.shiftpay.app`;
-- versionCode: `33`;
-- distribution: GitHub Releases;
-- source: private application repository;
-- artifact: production-signed APK;
-- certificate SHA256: `ff9c2db234892c093c6a821a47512687ad7f77b271a82a66a555c2ffbc23edcc`;
-- APK SHA256 and size are supplied in `shiftpay-release.json` and `SHA256SUMS`.
+## Функциональные изменения
 
-## Scope
+- Журнал: включительный произвольный диапазон дат с календарными picker-ами, календарными/фактически рабочими днями, часами, километрами и денежной разбивкой.
+- Локальный clipboard-отчёт расчёта заработка.
+- Независимые контрольные точки сверки с историей, согласованным балансом, расчётом периода после точки и сравнением с полным историческим балансом.
+- Явные русские actions «Редактировать» и «Удалить» для точек сверки через overflow menu; удаление требует подтверждения.
+- Восстановлен прямой доступ с главного экрана «Получил зарплату» к форме создания выплаты.
+- Сохранены создание/редактирование/удаление выплат, история распределений и canonical FIFO/manual/advance accounting.
+- Сохранены OTA reliability improvements, включая GitHub Pages fallback и строгие проверки package/version/size/SHA256/signer.
 
-«Мои смены» работает офлайн для локального учёта смен, заработка, выплат, журнала, календаря, статистики и локальных напоминаний. Ручная проверка GitHub обновлений выполняется только по действию пользователя; фонового polling, telemetry, ads и cloud sync нет.
+## Идентичность APK
 
-## Transparency
+- Package: `com.shiftpay.app`
+- Version: `1.0.5`
+- VersionCode: `38`
+- Size: `8,239,941` bytes
+- APK SHA256: `fbba2688b86bd68e6cf16199a6057852ddbb250d22dc1d2a75f5974ceef5b93e`
+- Production signer SHA256: `ff9c2db234892c093c6a821a47512687ad7f77b271a82a66a555c2ffbc23edcc`
 
-Перед публикацией этого первого release не были выполнены Android runtime installation, isolated restore rehearsal и actual OTA download/install E2E. Room instrumentation, 16 KB runtime и dependency security assessment остаются открытыми owner gates. Этот release не объявляется GOLD/STABLE или fully runtime-tested.
+## Acceptance and limits
 
-## Release manifest
+Owner explicitly reported physical acceptance of 1.0.5: everything works correctly. This is owner-reported physical evidence, not relabeled as independent agent runtime evidence. Independent Android instrumentation/runtime remains **NOT RUN**.
 
-`shiftpay-release.json` содержит numeric versionCode/versionName, package, APK asset, SHA256, size и release notes. Приложение принимает только более новый versionCode и проверяет package, version, SHA256 и signing certificate continuity.
-
-## Hotfix 1.0.1
-
-Version `1.0.1`, versionCode `34`, исправляет GitHub OTA redirect allowlist: GitHub release downloads переходят с `github.com` на `release-assets.githubusercontent.com`. В версии 1.0.0 этот корректный host отклонялся. Переход с 1.0.0 требует ручной установки v1.0.1 с fresh backup и без удаления текущего приложения.
-
-Android runtime installation, isolated restore rehearsal and actual OTA download/install E2E remain unverified. Этот release не объявляется GOLD/STABLE или fully runtime-tested.
+Перед обновлением создайте и проверьте свежую резервную копию. APK опубликован без исходников, credentials, backup-файлов и owner data.
