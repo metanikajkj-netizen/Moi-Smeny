@@ -16,9 +16,9 @@
 
 ## Установка
 
-Последний release: [Мои смены 1.0.15](https://github.com/metanikajkj-netizen/Moi-Smeny/releases/latest).
+Последний release: [Мои смены 1.0.16](https://github.com/metanikajkj-netizen/Moi-Smeny/releases/latest).
 
-Скачайте `ShiftPay-1.0.15.apk` и `SHA256SUMS`, проверьте checksum, затем установите APK через Android system installer. Перед обновлением создайте и проверьте резервную копию в приложении.
+Скачайте `ShiftPay-1.0.16.apk` и `SHA256SUMS`, проверьте checksum, затем установите APK через Android system installer. Перед обновлением создайте и проверьте резервную копию в приложении.
 
 Инструкция: [INSTALL_RU.md](INSTALL_RU.md).
 
