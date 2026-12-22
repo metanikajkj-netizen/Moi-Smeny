@@ -1,11 +1,11 @@
 {
-  "versionCode": 48,
-  "versionName": "1.0.15",
+  "versionCode": 49,
+  "versionName": "1.0.16",
   "package": "com.shiftpay.app",
-  "releaseTag": "v1.0.15",
-  "apkAsset": "ShiftPay-1.0.15.apk",
-  "assetUrl": "https://github.com/metanikajkj-netizen/Moi-Smeny/releases/download/v1.0.15/ShiftPay-1.0.15.apk",
-  "sha256": "021e42a779720cdd679ce8e15b18c36e2eefc9226176f3fe469339099ebcaec3",
+  "releaseTag": "v1.0.16",
+  "apkAsset": "ShiftPay-1.0.16.apk",
+  "assetUrl": "https://github.com/metanikajkj-netizen/Moi-Smeny/releases/download/v1.0.16/ShiftPay-1.0.16.apk",
+  "sha256": "64b55abb1ed292cca68aae3cdb63459cfb6b77de3dcf71d418f5b148514d9bac",
   "size": 8504542,
-  "releaseNotes": "Финальная UI-коррекция: выравнивание Home, прокрутка Calculations, кнопки Journal и детали графика; добавлены периодические уведомления о доступности обновлений без автоматической загрузки или установки."
+  "releaseNotes": "Техническое обновление для проверки автоматических уведомлений о новых версиях. Функциональных изменений нет."
 }
