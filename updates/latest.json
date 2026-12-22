@@ -1,11 +1,11 @@
 {
-  "versionCode": 43,
-  "versionName": "1.0.10",
+  "versionCode": 48,
+  "versionName": "1.0.15",
   "package": "com.shiftpay.app",
-  "releaseTag": "v1.0.10",
-  "apkAsset": "ShiftPay-1.0.10.apk",
-  "assetUrl": "https://github.com/metanikajkj-netizen/Moi-Smeny/releases/download/v1.0.10/ShiftPay-1.0.10.apk",
-  "sha256": "a31954d4345d25b155dd84dfd2cd009e80cb56af98857913a201190007815b0b",
-  "size": 8272705,
-  "releaseNotes": "Финальная компактная раскладка Home actions: Смена/Расход и full-width Выплата; удалено только Home-представление последней смены."
+  "releaseTag": "v1.0.15",
+  "apkAsset": "ShiftPay-1.0.15.apk",
+  "assetUrl": "https://github.com/metanikajkj-netizen/Moi-Smeny/releases/download/v1.0.15/ShiftPay-1.0.15.apk",
+  "sha256": "021e42a779720cdd679ce8e15b18c36e2eefc9226176f3fe469339099ebcaec3",
+  "size": 8504542,
+  "releaseNotes": "Финальная UI-коррекция: выравнивание Home, прокрутка Calculations, кнопки Journal и детали графика; добавлены периодические уведомления о доступности обновлений без автоматической загрузки или установки."
 }
