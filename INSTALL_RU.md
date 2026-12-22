@@ -2,15 +2,15 @@
 
 ## Установка approved release
 
-1. Откройте [GitHub Release v1.0.15](https://github.com/metanikajkj-netizen/Moi-Smeny/releases/tag/v1.0.15).
-2. Скачайте `ShiftPay-1.0.15.apk` и `SHA256SUMS`.
+1. Откройте [GitHub Release v1.0.16](https://github.com/metanikajkj-netizen/Moi-Smeny/releases/tag/v1.0.16).
+2. Скачайте `ShiftPay-1.0.16.apk` и `SHA256SUMS`.
 3. Проверьте checksum:
 
    ```bash
    sha256sum -c SHA256SUMS
    ```
 
-4. Проверьте package `com.shiftpay.app`, versionName `1.0.15`, versionCode `48` и signer SHA256 `ff9c2db234892c093c6a821a47512687ad7f77b271a82a66a555c2ffbc23edcc`.
+4. Проверьте package `com.shiftpay.app`, versionName `1.0.16`, versionCode `49` и signer SHA256 `ff9c2db234892c093c6a821a47512687ad7f77b271a82a66a555c2ffbc23edcc`.
 5. При необходимости разрешите установку из выбранного источника в Android.
 6. Установите APK через системный установщик; не удаляйте приложение автоматически.
 7. До обновления экспортируйте и проверьте резервную копию внутри приложения.
