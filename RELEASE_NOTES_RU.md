@@ -1,31 +1,25 @@
-# Release notes — «Мои смены» 1.0.7
+# Release notes — «Мои смены» 1.0.10
 
-## Все изменения после публичного 1.0.5
+## Все изменения после публичного 1.0.7
 
-- Журнал: включительный произвольный диапазон дат, календарные/фактически рабочие дни, часы, километры и денежная разбивка.
-- Локальные clipboard-отчёты расчёта заработка и сверки.
-- Независимые контрольные точки сверки с историей, согласованным балансом и деталями периода после точки.
-- Восстановлен прямой доступ с главного экрана «Получил зарплату» к форме выплаты.
-- Standalone возмещаемые расходы сотрудника: категории, календарная дата, decimal RUB amount, комментарий, CRUD, backup и settlement integration.
-- Standalone expenses увеличивают долг работодателя, но не создают смены, часы, километры или salary payments.
-- Расходы доступны в Journal отдельно от смен, включая expense-only даты и несколько расходов на одной дате.
-- Добавлен фильтр «Все записи» / «Смены» / «Расходы» с сохранением CURRENT/HISTORICAL/ALL и date-range semantics.
-- Исправлена тема standalone expense dialog для light/dark/system режимов приложения.
-- Все шесть категорий расходов видимы и доступны на компактных экранах.
-- Reconciliation detail разделяет рабочие начисления и standalone expenses после точки и раскрывает индивидуальные date/category/amount/comment details.
-- Сохранены payment history, FIFO/manual/advance allocation и OTA reliability improvements, включая GitHub Pages fallback и строгие package/version/SHA256/signer checks.
+- Сохранены расчёты заработка по диапазону дат, контрольные точки сверки и standalone возмещаемые расходы.
+- Сохранены компактные Journal/Summary/Payments интерфейсы, фильтры, отчёты и payment/reconciliation controls.
+- Финальная Home action layout refinement: равные кнопки «Смена» и «Расход» в первом ряду, full-width «Выплата» во втором ряду.
+- Все три действия сохраняют существующие иконки, callbacks и прямое открытие форм.
+- Удалено только Home-представление «Последняя смена» и связанный Home empty state; shift data и Journal records не изменялись.
+- Settings, accounting, Room, BackupCodec, FIFO/manual/advance allocation и OTA не изменялись.
+
+## Acceptance and limits
+
+Owner explicitly confirmed physical acceptance of 1.0.10 and approved public publication. Это owner-reported physical evidence, не независимое agent runtime evidence. Independent Android instrumentation/runtime remains **NOT RUN**.
+
+Перед обновлением создайте и проверьте свежую резервную копию. APK опубликован без исходников, credentials, backup-файлов и owner data.
 
 ## Идентичность APK
 
 - Package: `com.shiftpay.app`
-- Version: `1.0.7`
-- VersionCode: `40`
-- Size: `8,272,709` bytes
-- APK SHA256: `45e1bb390999748089f0923f98344b85b09c9f2e9e78c079efdb74f8b82a2484`
+- Version: `1.0.10`
+- VersionCode: `43`
+- Size: `8,272,705` bytes
+- APK SHA256: `a31954d4345d25b155dd84dfd2cd009e80cb56af98857913a201190007815b0b`
 - Production signer SHA256: `ff9c2db234892c093c6a821a47512687ad7f77b271a82a66a555c2ffbc23edcc`
-
-## Acceptance and limits
-
-Owner explicitly confirmed physical acceptance: everything works, no complaints. Это owner-reported physical evidence, не независимое agent runtime evidence. Independent Android instrumentation/runtime remains **NOT RUN**.
-
-Перед обновлением создайте и проверьте свежую резервную копию. APK опубликован без исходников, credentials, backup-файлов и owner data.

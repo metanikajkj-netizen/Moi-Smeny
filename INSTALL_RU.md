@@ -16,7 +16,7 @@
 
 ## Обновление из приложения
 
-Текущий публичный release: [Мои смены 1.0.7](https://github.com/metanikajkj-netizen/Moi-Smeny/releases/tag/v1.0.7).
+Текущий публичный release: [Мои смены 1.0.10](https://github.com/metanikajkj-netizen/Moi-Smeny/releases/tag/v1.0.10).
 
 В разделе «Настройки → О приложении» нажмите «Проверить обновление». Приложение выполняет один публичный HTTPS-запрос к GitHub Releases. Если релиз отсутствует, отображается «Опубликованных обновлений пока нет».
 
@@ -42,10 +42,10 @@ Debug и production APK могут иметь разные подписи. Andro
 
 ```json
 {
-  "versionCode": 40,
-  "versionName": "1.0.7",
+  "versionCode": 43,
+  "versionName": "1.0.10",
   "package": "com.shiftpay.app",
-  "apkAsset": "ShiftPay-1.0.7.apk",
+  "apkAsset": "ShiftPay-1.0.10.apk",
   "sha256": "<64 lowercase hex characters>",
   "size": 12345678,
   "releaseNotes": "..."
