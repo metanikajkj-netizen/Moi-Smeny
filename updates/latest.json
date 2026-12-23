@@ -1,11 +1,11 @@
 {
-  "versionCode": 49,
-  "versionName": "1.0.16",
+  "versionCode": 50,
+  "versionName": "1.0.17",
   "package": "com.shiftpay.app",
-  "releaseTag": "v1.0.16",
-  "apkAsset": "ShiftPay-1.0.16.apk",
-  "assetUrl": "https://github.com/metanikajkj-netizen/Moi-Smeny/releases/download/v1.0.16/ShiftPay-1.0.16.apk",
-  "sha256": "64b55abb1ed292cca68aae3cdb63459cfb6b77de3dcf71d418f5b148514d9bac",
+  "releaseTag": "v1.0.17",
+  "apkAsset": "ShiftPay-1.0.17.apk",
+  "assetUrl": "https://github.com/metanikajkj-netizen/Moi-Smeny/releases/download/v1.0.17/ShiftPay-1.0.17.apk",
+  "sha256": "5653e585de3f2711ffe510f569559d32ea1e70029ac591ea5a1317361be5acd7",
   "size": 8504542,
-  "releaseNotes": "Техническое обновление для проверки автоматических уведомлений о новых версиях. Функциональных изменений нет."
+  "releaseNotes": "Исправлен компактный выбор категорий в диалоге «Новый шаблон» и добавлен календарный выбор периода «Диапазон» в «Итоги». Сохранены категории, расчёты и данные; публичная сборка прошла owner physical acceptance 7/7."
 }
