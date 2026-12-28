@@ -1,11 +1,11 @@
 {
-  "versionCode": 73,
-  "versionName": "1.1.0",
+  "versionCode": 75,
+  "versionName": "1.1.2",
   "package": "com.shiftpay.app",
-  "releaseTag": "v1.1.0",
-  "apkAsset": "ShiftPay-1.1.0.apk",
-  "assetUrl": "https://github.com/metanikajkj-netizen/Moi-Smeny/releases/download/v1.1.0/ShiftPay-1.1.0.apk",
-  "sha256": "32227749791681593426033aeea21c25aacd0df0ee52082030452545729c2451",
-  "size": 8520926,
-  "releaseNotes": "Обновлены заголовки пяти вкладок. Убраны повторяющиеся подписи. Сохранено исправление ввода суммы расходов."
+  "releaseTag": "v1.1.2",
+  "apkAsset": "ShiftPay-1.1.2.apk",
+  "assetUrl": "https://github.com/metanikajkj-netizen/Moi-Smeny/releases/download/v1.1.2/ShiftPay-1.1.2.apk",
+  "sha256": "297d4948cc9c37d331d2d822838e9ed911199d77224c4e1f91f01806abb3a9c8",
+  "size": 8554022,
+  "releaseNotes": "Необязательный Telegram-вход, облачная история копий, ручное восстановление и opt-in автоматическое сохранение. Вход не переносит записи автоматически; пустая локальная база не загружается поверх удалённой истории. Исправлена обработка сжатых ответов и ошибок входа."
 }
