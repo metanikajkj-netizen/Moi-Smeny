@@ -1,11 +1,12 @@
 {
-  "versionCode": 75,
-  "versionName": "1.1.2",
+  "versionCode": 79,
+  "versionName": "1.1.6",
   "package": "com.shiftpay.app",
-  "releaseTag": "v1.1.2",
-  "apkAsset": "ShiftPay-1.1.2.apk",
-  "assetUrl": "https://github.com/metanikajkj-netizen/Moi-Smeny/releases/download/v1.1.2/ShiftPay-1.1.2.apk",
-  "sha256": "297d4948cc9c37d331d2d822838e9ed911199d77224c4e1f91f01806abb3a9c8",
-  "size": 8554022,
-  "releaseNotes": "Необязательный Telegram-вход, облачная история копий, ручное восстановление и opt-in автоматическое сохранение. Вход не переносит записи автоматически; пустая локальная база не загружается поверх удалённой истории. Исправлена обработка сжатых ответов и ошибок входа."
+  "releaseTag": "v1.1.6",
+  "apkAsset": "ShiftPay-1.1.6.apk",
+  "assetUrl": "https://github.com/metanikajkj-netizen/Moi-Smeny/releases/download/v1.1.6/ShiftPay-1.1.6.apk",
+  "sha256": "2351818809e4406bab8041484adcb4767309eadd1e56e0803373196618405d8",
+  "size": 8553910,
+  "signerSha256": "ff9c2db234892c093c6a821a47512687ad7f77b271a82a66a555c2ffbc23edcc",
+  "releaseNotes": "Безопасное разрешение конфликтов облачных копий: устаревшие pending-загрузки не перезаписывают новые удалённые ревизии; HTTP 409 требует явного разрешения; повторные запросы сохраняют idempotency key."
 }
